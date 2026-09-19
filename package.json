@@ -1,0 +1,41 @@
+{
+  "name": "velin",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "lint:doctor": "bunx react-doctor@latest -y",
+    "format": "turbo format",
+    "format:tailwind": "prettier --write .",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "update": "bunx npm-check-updates -u",
+    "upgrade:tailwindcss": "bunx @tailwindcss/upgrade"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "@workspace/typescript-config": "workspace:*",
+    "prettier": "^3.9.8",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "prettier-plugin-tailwindcss-canonical-classes": "^0.1.6",
+    "turbo": "^2.11.2",
+    "typescript": "^7"
+  },
+  "packageManager": "bun@1.4.3",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "dependencies": {
+    "glimm": "^0.3.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "trustedDependencies": [
+    "unrs-resolver"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "@workspace/typescript-config/react-library.json",
+  "compilerOptions": {
+    "paths": { "@workspace/ui/*": ["./src/*"] },
+    // `bun test` suites import `bun:test`; the types come from @types/bun at
+    // the workspace root. Naming it explicitly is required — automatic
+    // inclusion of @types packages does not pick it up here.
+    "types": ["bun"]
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"]
+}

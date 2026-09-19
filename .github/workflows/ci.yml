@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: typecheck, lint, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # Pinned to the version in package.json's "packageManager" field so CI
+      # installs with the same Bun that wrote bun.lock.
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+
+      - name: Install
+        run: bun install --frozen-lockfile
+
+      # Gate 1: tsc --noEmit in every package.
+      - name: Typecheck
+        run: bun run typecheck
+
+      # Gate 2: eslint, ratcheted per package via --max-warnings
+      # (apps/admin 123, packages/ui 380). Fix findings; never raise it here.
+      - name: Lint
+        run: bun run lint
+
+      # Gate 3: bun test (packages/ui + apps/admin).
+      - name: Test
+        run: bun run test
+
+      # Cache Turbo's task results between runs — the gates above are cached
+      # per-package, so an unchanged package is not re-linted.
+      - name: Cache Turbo
+        uses: actions/cache@v4
+        with:
+          path: .turbo
+          key: turbo-${{ runner.os }}-${{ github.sha }}
+          restore-keys: |
+            turbo-${{ runner.os }}-

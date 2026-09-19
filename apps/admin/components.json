@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-nova",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "app/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@/components",
+    "hooks": "@/hooks",
+    "lib": "@/lib",
+    "utils": "@/lib/utils",
+    "ui": "@/components/ui"
+  },
+  "rtl": true,
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "registries": {
+    "@persianlabs": "https://ui.persian-labs.ir/r/{name}.json",
+    "@persianlabsui": "https://ui.persian-labs.ir/r/{name}.json",
+    "@pdfcn": "https://pdfcn.dev/r/{name}.json",
+    "@evilcharts": "https://evilcharts.com/r/{name}.json"
+  }
+}
