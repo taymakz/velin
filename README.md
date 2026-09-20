@@ -3,6 +3,7 @@
 A Persian-first (RTL) admin dashboard template. Next.js 16 (App Router) + React
 19 + Tailwind v4, in a Bun workspaces + Turbo monorepo:
 
+
 - `apps/admin` — the dashboard app.
 - `packages/ui` — the component library it renders (`@workspace/ui/*`).
 
