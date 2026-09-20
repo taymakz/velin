@@ -252,6 +252,24 @@ export function AuthPageClient() {
           {machine.flow === "phone" && (
             <CardDescription>
               برای ادامه، شماره موبایل حساب مدیریتی خود را وارد کنید.
+              <br />
+              <span className="text-amber-600 dark:text-amber-400">
+                در نسخه دمو، هر شماره موبایلی پذیرفته می‌شود.
+              </span>
+            </CardDescription>
+          )}
+          {machine.flow === "password" && (
+            <CardDescription>
+              <span className="text-amber-600 dark:text-amber-400">
+                در نسخه دمو، هر رمز عبوری پذیرفته می‌شود.
+              </span>
+            </CardDescription>
+          )}
+          {machine.flow === "otp" && (
+            <CardDescription>
+              <span className="text-amber-600 dark:text-amber-400">
+                در نسخه دمو، هر کد تاییدی پذیرفته می‌شود.
+              </span>
             </CardDescription>
           )}
         </CardHeader>
