@@ -1,22 +1,18 @@
-import { ThemeProvider as NextThemesProvider } from "next-themes"
-
 import { FinishBootstrap } from "@/components/auth/finish-bootstrap"
 
-/** Auth is always dark - no light mode, no toggle. The nested provider's
-    forcedTheme wins over the stored preference while under /auth. */
+/** Auth is always dark - no light mode, no toggle. A plain `.dark` wrapper
+    (not a nested next-themes provider - nesting fights the root provider
+    over <html> and the light theme wins) scopes the dark tokens +
+    `dark:` variant to this subtree only. Global theme stays untouched. */
 export default function AuthLayout({
   children,
 }: {
   children: React.ReactNode
 }) {
   return (
-    <NextThemesProvider
-      attribute="class"
-      forcedTheme="dark"
-      disableTransitionOnChange
-    >
+    <div className="dark" style={{ colorScheme: "dark" }}>
       <FinishBootstrap />
       {children}
-    </NextThemesProvider>
+    </div>
   )
 }
