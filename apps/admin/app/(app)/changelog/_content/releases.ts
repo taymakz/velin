@@ -31,13 +31,6 @@ export const CHANGELOG_ENTRIES: ChangelogEntry[] = [
     image: "https://picsum.photos/seed/velin-variant-edit/960/540",
   },
   {
-    slug: "template-promo-banner",
-    title: "بنر پیشنهاد قالب",
-    date: "۱۳ شهریور",
-    summary: "بنر تخفیف قالب با قیمت خط‌خورده و دکمه خرید.",
-    image: "https://picsum.photos/seed/velin-promo-banner/960/540",
-  },
-  {
     slug: "mobile-drawer-width",
     title: "کشوی موبایل هم‌عرض دسکتاپ",
     date: "۶ شهریور",
