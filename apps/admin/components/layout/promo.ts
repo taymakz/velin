@@ -1,6 +1,6 @@
 /** Shared template-purchase pricing: list price + discount come from the
     environment (NEXT_PUBLIC_*, build-time); the sale price is derived, never
-    hardcoded. Used by the sidebar promo banner and the /buy page. */
+    hardcoded. Serves the /api/template-price endpoint. */
 
 export const TEMPLATE_URL = "https://t.me/velintemplate?direct"
 

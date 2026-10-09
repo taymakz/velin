@@ -24,7 +24,6 @@ import { useAuthBootstrap } from "@/components/auth/auth-bootstrap"
 import { SidebarDrillDownNav } from "@/components/drill-down-nav"
 import { SidebarProfileHeader } from "@/components/layout/user-dropdown"
 import { SidebarHelpMenu } from "@/components/layout/sidebar-help-menu"
-import { SidebarPromoBanner } from "@/components/layout/sidebar-promo-banner"
 import type { NavSection } from "@workspace/ui/lib/fake-data"
 import { toFaNumber } from "@workspace/ui/lib/format"
 import { useNavSections } from "@/components/layout/nav.config"
@@ -258,7 +257,6 @@ export function AppSidebar({
               </div>
             </div>
           ) : null}
-          <SidebarPromoBanner />
           <SidebarHelpMenu />
         </SidebarFooter>
       ) : null}
