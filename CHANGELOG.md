@@ -29,6 +29,7 @@ changelog is updated in the same commit as the change.
 
 ### Changed
 
+- Repo: switch the template licence to MIT (free use, modification and redistribution)
 - React: upgrade to 19.3.0 in both workspaces (types matched, next/motion untouched) (c057b98)
 - Stores: migrate the six settings modules onto the local-store core (be00241)
 - Stores: cross-tab sync for the domain registries and the mock DB (daf3a3c)

@@ -62,9 +62,9 @@ the template fully functional.
 
 ## License
 
-The template is sold under the terms in [LICENSE](LICENSE): one purchase,
-unlimited use; no resale, no sharing. Third-party dependencies keep their own
-licences. See also [CONTRIBUTING.md](CONTRIBUTING.md).
+MIT - free to use, modify and redistribute, including commercially. See
+[LICENSE](LICENSE). Third-party dependencies keep their own licences. See
+also [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Changelog
 
