@@ -15,7 +15,7 @@ export const instant = false
 export default function Page() {
   return (
     <div className="flex min-h-full flex-col gap-6">
-      <PageHeader title="داشبورد" showDate />
+      <PageHeader title="پنل مدیریت غرفه مشترک" showDate />
       <div className="flex min-w-0 flex-col gap-4 px-4 pb-6 lg:px-6">
         <DashboardQuickActions />
         <DashboardKpi />
